@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 16px;
+  background-color: #f2ebe3;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #6c7289;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+
+.card {
+  width: 100%;
+  max-width: 343px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+.card-media {
+  display: block;
+}
+
+.card-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.category {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #6c7289;
+}
+
+.title {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  color: #1c232b;
+}
+
+.description {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.64;
+  color: #6c7289;
+}
+
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  margin-top: 4px;
+}
+
+.price-new {
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  color: #3c8067;
+}
+
+.price-old {
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: line-through;
+  color: #6c7289;
+}
+
+
+.btn {
+  width: 100%;
+  padding: 15px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3c8067;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #1b4032;
+}
+
+.btn:focus-visible {
+  outline: 3px solid #1b4032;
+  outline-offset: 2px;
+  background-color: #1b4032;
+}
+
+
+@media (min-width: 640px) {
+  .card {
+    max-width: 600px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-content {
+    padding: 32px;
+    justify-content: space-between;
+  }
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  color: #6c7289;
+}
+
+.attribution a {
+  color: #3c8067;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.attribution a:hover {
+  text-decoration: underline;
+}
